@@ -40,9 +40,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&amp;family=JetBrains+Mono:wght@400..700&amp;family=Space+Grotesk:wght@500..700&amp;display=swap">
 <link rel="stylesheet" href="./css/base.css">
 <link rel="stylesheet" href="./css/layout.css">
-<link rel="stylesheet" href="./css/components.css">
+<link rel="stylesheet" href="./css/components.css?v=f7decffc">
 <link rel="stylesheet" href="./css/animations.css">
-<link rel="stylesheet" href="./css/responsive.css">
+<link rel="stylesheet" href="./css/responsive.css?v=b7829591">
 
 <script>
   /* Set the JS flag and the language before first paint to avoid a flash. */
@@ -428,8 +428,79 @@
 
       <div class="projects">
 
-        <!-- 01 — TFG-BBDD-TRUCKS -->
-        <article class="project project-wide reveal is-linked" data-repo="TFG-BBDD-TRUCKS">
+        <!-- 01 — Atajo -->
+        <article id="atajo" class="project project-wide reveal is-linked" data-repo="Atajo" aria-labelledby="atajo-title">
+          <div class="project-visual" data-anim aria-hidden="true">
+            <svg class="viz viz-route" viewBox="0 0 440 300" role="presentation" focusable="false">
+              <defs>
+                <pattern id="atajo-blocks" width="104" height="80" patternUnits="userSpaceOnUse" patternTransform="rotate(-16)">
+                  <path d="M0 0H104V80H0Z M38 0V80 M0 50H104 M70 0V50 M38 23H70" fill="none" stroke="#7dd3fc" stroke-opacity=".13" stroke-width="1.5"/>
+                </pattern>
+                <linearGradient id="atajo-line">
+                  <stop stop-color="#38bdf8"/><stop offset=".5" stop-color="#67e8f9"/><stop offset="1" stop-color="#c4b5fd"/>
+                </linearGradient>
+                <path id="atajo-route" d="M88 228H132Q144 228 144 216V196Q144 184 156 184H178Q186 184 192 178L248 122Q254 116 262 116H286Q298 116 298 104V98Q298 86 310 86H350"/>
+              </defs>
+              <rect x="-500" y="-200" width="1440" height="700" fill="url(#atajo-blocks)"/>
+              <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 -100C7 80 205 50 226 153S212 339 464 390" stroke="#0c3655" stroke-width="22"/>
+                <path d="M20 -100C7 80 205 50 226 153S212 339 464 390" stroke="#16496c" stroke-width="14"/>
+                <path d="M-400 348L144 192V30L408 -46 M-80 86H560 M-40 228H288L480 36 M88 350V86L225 -51 M144 116H560 M-20 -20L350 350 M350 -80V194L500 344" stroke="#22344e" stroke-width="4"/>
+                <path class="route-alternative" d="M144 196V128Q144 116 156 116H227Q236 116 242 110L260 92Q266 86 274 86H310" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="4 6"/>
+                <use href="#atajo-route" stroke="#06142e" stroke-width="11"/>
+                <use href="#atajo-route" stroke="url(#atajo-line)" stroke-width="5"/>
+              </g>
+              <circle cx="88" cy="228" r="8" fill="#071325" stroke="#7dd3fc" stroke-width="4"/>
+              <g transform="translate(220 150)">
+                <circle r="32" fill="#38bdf8" opacity=".14"/>
+                <circle r="20" fill="#0284c7" stroke="#e0f2fe" stroke-width="2"/>
+                <path d="M0 -12L9 10L0 6L-9 10Z" fill="#fff" transform="rotate(45)"/>
+              </g>
+              <g transform="translate(350 86)">
+                <ellipse rx="14" ry="5" fill="#f472b6" opacity=".25"/>
+                <path d="M0 0S-16 -15 -16 -25a16 16 0 1 1 32 0C16 -15 0 0 0 0Z" fill="#c00067" stroke="#f9a8d4" stroke-width="2"/>
+                <circle cy="-25" r="6" fill="#fff"/>
+              </g>
+            </svg>
+            <span class="viz-label">GPS</span>
+          </div>
+
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-index" aria-hidden="true">01</span>
+              <ul class="project-meta" data-repo-meta hidden>
+                <li data-repo-lang></li>
+                <li data-repo-stars></li>
+                <li data-repo-updated></li>
+              </ul>
+            </div>
+            <div class="atajo-heading">
+              <img src="./assets/img/atajo.png" width="48" height="48" loading="lazy" decoding="async" alt="">
+              <div>
+                <h3 id="atajo-title">Atajo</h3>
+                <p class="project-context" data-i18n="projects.atajoContext">GPS navigation · Android 7.0+ · Spain</p>
+              </div>
+            </div>
+            <p data-i18n="projects.atajo">Offline maps, traffic alerts from Spain’s DGT and routes by car, motorbike, bicycle or on foot. A Java bridge connects the Preact interface to Android’s GPS and text-to-speech services. An optional Node.js server handles community reports.</p>
+            <ul class="project-tags"><li>TypeScript</li><li>Preact</li><li>Java</li><li>MapLibre GL JS</li><li>Node.js</li></ul>
+            <small class="atajo-status" data-i18n="projects.atajoStatus">v1.0.0 pre-release · Testing on physical devices is pending.</small>
+            <div class="atajo-actions">
+              <a class="project-link stretched" href="https://github.com/TsCesar/Atajo" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="projects.viewRepo">View repository</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                <span class="sr-only">Atajo</span>
+              </a>
+              <a class="project-link project-release" href="https://github.com/TsCesar/Atajo/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="projects.atajoRelease">Release notes &amp; APK</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                <span class="sr-only">Atajo v1.0.0</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02 — TFG-BBDD-TRUCKS -->
+        <article class="project project-capstone reveal is-linked" data-repo="TFG-BBDD-TRUCKS">
           <div class="project-visual" data-anim aria-hidden="true">
             <svg class="viz viz-schema" viewBox="0 0 320 220" role="presentation" focusable="false">
               <g class="viz-links">
@@ -450,7 +521,7 @@
 
           <div class="project-body">
             <div class="project-top">
-              <span class="project-index" aria-hidden="true">01</span>
+              <span class="project-index" aria-hidden="true">02</span>
               <ul class="project-meta" data-repo-meta hidden>
                 <li data-repo-lang></li>
                 <li data-repo-stars></li>
@@ -469,7 +540,7 @@
           </div>
         </article>
 
-        <!-- 02 — PSP-TRUCKS -->
+        <!-- 03 — PSP-TRUCKS -->
         <article class="project reveal is-linked" data-repo="PSP-TRUCKS">
           <div class="project-visual" data-anim aria-hidden="true">
             <svg class="viz viz-network" viewBox="0 0 320 220" role="presentation" focusable="false">
@@ -488,7 +559,7 @@
 
           <div class="project-body">
             <div class="project-top">
-              <span class="project-index" aria-hidden="true">02</span>
+              <span class="project-index" aria-hidden="true">03</span>
               <ul class="project-meta" data-repo-meta hidden>
                 <li data-repo-lang></li>
                 <li data-repo-stars></li>
@@ -507,7 +578,7 @@
           </div>
         </article>
 
-        <!-- 03 — ArcadePong -->
+        <!-- 04 — ArcadePong -->
         <article class="project reveal is-linked" data-repo="ArcadePong">
           <div class="project-visual" data-anim aria-hidden="true">
             <div class="viz-pong">
@@ -521,7 +592,7 @@
 
           <div class="project-body">
             <div class="project-top">
-              <span class="project-index" aria-hidden="true">03</span>
+              <span class="project-index" aria-hidden="true">04</span>
               <ul class="project-meta" data-repo-meta hidden>
                 <li data-repo-lang></li>
                 <li data-repo-stars></li>
@@ -663,6 +734,6 @@
 
 <div class="toast" role="status" aria-live="polite" data-toast></div>
 
-<script src="./js/app.js" defer></script>
+<script src="./js/app.js?v=8e0a6248" defer></script>
 </body>
 </html>

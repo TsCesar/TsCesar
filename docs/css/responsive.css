@@ -22,6 +22,8 @@
 
   .core-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 
+  .projects { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+  .project-capstone { grid-column: 1 / -1; }
   .project-wide { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
   .project-wide .project-visual {
     border-right: 0;

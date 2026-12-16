@@ -798,7 +798,7 @@
 /* ---------- Projects ---------- */
 .projects {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(.9rem, 2vw, 1.4rem);
 }
 
@@ -860,6 +860,17 @@
   font-size: var(--fs-xs);
   font-weight: 700;
   letter-spacing: .12em;
+}
+
+/* Atajo — extend the streets past the viewBox without cropping the route. */
+.viz-route {
+  position: absolute;
+  width: 100%; height: 100%;
+  max-width: none;
+  overflow: visible;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .route-alternative { animation: dashFlow 5s linear infinite; }
 }
 
 /* Schema visual */
@@ -995,9 +1006,7 @@
   transition: transform var(--dur) var(--ease);
 }
 
-/* "Stretched link": one real anchor whose ::after covers the whole card, so
-   the entire card is clickable while the DOM stays valid (no nested <a>) and
-   there is still exactly one tab stop with a visible focus ring.
+/* The repository link's ::after covers the whole card.
    The anchor itself must stay `position: static`, otherwise the overlay is
    sized against the link instead of the card. */
 .project.is-linked { position: relative; }
@@ -1016,6 +1025,36 @@
   outline-offset: 3px;
 }
 .project-link.stretched:focus-visible { outline: none; }
+
+.atajo-heading {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  margin-bottom: .85rem;
+}
+.atajo-heading .project-context { margin-bottom: 0; }
+.atajo-status {
+  margin-top: var(--space-sm);
+  color: var(--text-2);
+  font-size: var(--fs-xs);
+}
+.atajo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem var(--space-sm);
+  margin-top: var(--space-xs);
+}
+.atajo-actions .project-link { min-height: 44px; margin: 0; padding-block: 0; }
+/* Keep the release link independently clickable above the repository link. */
+.project.is-linked .project-release {
+  position: relative;
+  z-index: 2;
+  padding-inline: .85rem;
+  border: 1px solid rgba(56, 189, 248, .35);
+  border-radius: var(--r-md);
+  background: rgba(56, 189, 248, .07);
+}
+.project.is-linked .project-release:is(:hover, :focus-visible) { border-color: var(--accent); }
 
 .projects-footer {
   display: flex;

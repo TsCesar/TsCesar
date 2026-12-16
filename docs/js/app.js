@@ -252,6 +252,10 @@
 
       "projects.kicker": "Featured projects",
       "projects.title": "Projects that show how I think and build.",
+      "projects.atajoContext": "GPS navigation · Android 7.0+ · Spain",
+      "projects.atajo": "Offline maps, traffic alerts from Spain’s DGT and routes by car, motorbike, bicycle or on foot. A Java bridge connects the Preact interface to Android’s GPS and text-to-speech services. An optional Node.js server handles community reports.",
+      "projects.atajoStatus": "v1.0.0 pre-release · Testing on physical devices is pending.",
+      "projects.atajoRelease": "Release notes & APK",
       "projects.tfgContext": "Final degree project (TFG) — DAM",
       "projects.tfg": "Relational MySQL database for a road transport operator, taken from domain analysis and ER modelling through 3NF normalisation, physical design and SQL exploitation with joins and triggers.",
       "projects.pspContext": "Client-server systems · Python",
@@ -379,6 +383,10 @@
 
       "projects.kicker": "Proyectos destacados",
       "projects.title": "Proyectos que muestran cómo pienso y cómo construyo.",
+      "projects.atajoContext": "Navegación GPS · Android 7.0+ · España",
+      "projects.atajo": "Mapas sin conexión, avisos de la DGT y rutas en coche, moto, bici o a pie. Un puente en Java conecta la interfaz de Preact con el GPS y la síntesis de voz de Android. Un servidor opcional en Node.js gestiona los avisos de la comunidad.",
+      "projects.atajoStatus": "v1.0.0 preliminar · Pendiente de pruebas en dispositivos físicos.",
+      "projects.atajoRelease": "Notas y APK",
       "projects.tfgContext": "Trabajo Fin de Grado (TFG) — DAM",
       "projects.tfg": "Base de datos relacional MySQL para una operadora de transporte por carretera, desarrollada desde el análisis del dominio y el modelo E/R hasta la normalización en 3FN, el diseño físico y la explotación SQL con JOINs y triggers.",
       "projects.pspContext": "Sistemas cliente-servidor · Python",
