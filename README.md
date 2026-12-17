@@ -37,6 +37,8 @@
 
 I'm a Junior Software Developer from León, Spain, and a qualified Higher Technician in Multiplatform Application Development (DAM).
 
+My personal projects include [**Atajo**](https://tscesar.github.io/TsCesar/#atajo), a GPS navigation app for Android that displays Spanish road signs and lane guidance.
+
 I currently work at Proconsi, supporting enterprise software and working every day with business applications, databases and real technical issues.
 
 ⚙️ What I do professionally
@@ -241,6 +243,26 @@ Working with real business applications and data has made me methodical: underst
 </p>
 
 🧩 Featured repositories
+
+<div align="center">
+  <a href="https://github.com/TsCesar/Atajo"><img src="./docs/assets/img/atajo.png" width="64" height="64" alt="Atajo"></a>
+  <h3>Atajo · GPS navigation for Spain</h3>
+  <p><code>Android 7.0+</code> <code>TypeScript</code> <code>Preact</code> <code>Java</code> <code>MapLibre GL JS</code> <code>Node.js</code></p>
+</div>
+
+Atajo lets you compare routes by car, motorbike, bicycle or on foot and preview a trip with voice guidance. Downloaded maps work offline. Route calculation and live incident updates from Spain’s traffic authority (DGT) require an internet connection.
+
+A [Java bridge](https://github.com/TsCesar/Atajo/blob/main/android/app/src/main/java/app/atajo/Bridge.java) gives the Preact interface access to Android’s GPS and text-to-speech services. An optional [Node.js server](https://github.com/TsCesar/Atajo/blob/main/server/server.mjs) lets users report incidents to other road users.
+
+<div align="center">
+  <p><strong>v1.0.0 pre-release</strong> · Testing on physical devices and on the road is still pending.</p>
+  <p>
+    <a href="https://github.com/TsCesar/Atajo"><strong>Source code</strong></a> &nbsp;·&nbsp;
+    <a href="https://github.com/TsCesar/Atajo/releases/tag/v1.0.0"><strong>Release notes &amp; APK</strong></a> &nbsp;·&nbsp;
+    <a href="https://tscesar.github.io/TsCesar/#atajo"><strong>View in portfolio</strong></a>
+  </p>
+  <h3>Other projects</h3>
+</div>
 
 <div align="center">
 
